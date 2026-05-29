@@ -1,0 +1,9 @@
+# MATLAB
+*.asv
+*.autosave
+*.fig
+*.mlx~
+
+# Operating system files
+.DS_Store
+Thumbs.db
